@@ -308,6 +308,9 @@
   .cultivar{margin:12px 0 0;display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:8px;background:var(--paper-2);border:1px solid var(--line);border-radius:2px;padding:6px 12px;font-size:14px;color:var(--ink)}
   .cultivar .cv-key{font-family:var(--label);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
   .cultivar .cv-sub{color:var(--ink-soft);font-size:13px;font-style:italic}
+  /* 2026-12-27 燻太さんの言葉など「」で長い文を引くときは、カッコだけで1行を使わないよう、ふつうの文として流す。見出し（cv-key）は文の上に置く（燻太さんの希望） */
+  .cultivar:has(> b, > strong){display:block}
+  .cultivar:has(> b, > strong) .cv-key{display:block;margin:0 0 4px}
   .field{margin-top:24px}
   .field-label{font-family:var(--label);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--green);margin:0 0 12px;font-weight:600;display:flex;align-items:center;gap:10px}
   .field-label::after{content:"";flex:1;height:0;border-top:1px solid var(--line)}
